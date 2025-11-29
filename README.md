@@ -51,7 +51,7 @@ O banco de dados `livraria_saber` é composto pelas seguintes tabelas principais
 
 1.  **Clone o repositório:**
     ```bash
-    git clone [https://github.com/letyxlira/Sistema-de-Banco-de-Dados.git](https://github.com/letyxlira/Sistema-de-Banco-de-Dados.git)
+    git clone https://github.com/letyxlira/Sistema-de-Banco-de-Dados.git
     ```
 
 2.  **Importe o Script SQL:**
